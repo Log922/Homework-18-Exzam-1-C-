@@ -1,0 +1,3 @@
+The quick brown fox jumps over the lazy dog. 
+However, the dog, being tired, didn't even move. 
+Surprisingly, the fox waited; then it walked away.

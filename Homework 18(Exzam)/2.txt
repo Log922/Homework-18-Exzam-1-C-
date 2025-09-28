@@ -1,0 +1,47 @@
+Кількість слів: 25
+Кількість речень: 3
+Кількість символів: 120
+Слова повторуються: 
+the 4
+quick 1
+brown 1
+fox 2
+jumps 1
+over 1
+lazy 1
+dog 2
+however 1
+being 1
+tired 1
+didn't 1
+even 1
+move 1
+surprisingly 1
+waited 1
+then 1
+it 1
+walked 1
+away 1
+
+Відсортовані: 
+the 4
+quick 2
+fox 2
+brown 1
+jumps 1
+over 1
+dog 1
+lazy 1
+however 1
+being 1
+tired 1
+didn't 1
+even 1
+move 1
+surprisingly 1
+waited 1
+then 1
+it 1
+walked 1
+away 1
+Найповторюваніше слово: the повторюється 4 разів
